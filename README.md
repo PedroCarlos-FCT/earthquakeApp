@@ -1,6 +1,86 @@
-### Project Plan: Earthquake Visualizer
+# Earthquake Visualizer
 
------
+A React-based earthquake visualization application that displays real-time earthquake data from the USGS API with interactive maps and search functionality.
+
+## Setup Guide
+
+### Prerequisites
+
+Before you begin, ensure you have the following installed:
+- **Node.js**
+- **npm** or **yarn**
+- A **Firebase project** (for authentication and database)
+
+### Installation
+
+1. **Clone the repository** (if applicable) or navigate to the project directory:
+   ```bash
+   cd earthquake-app
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+### Firebase Configuration
+
+1. **Create a Firebase project:**
+   - Create a new project or use an existing one
+   - Enable Authentication and Firestore Database
+
+2. **Get your Firebase config:**
+   - In your Firebase project, go to Project Settings
+   - Scroll down to "Your apps" and click on the web app icon
+   - Copy the Firebase configuration object
+
+3. **Create environment variables:**
+   Create a `.env` file in the root directory with your Firebase configuration:
+   ```env
+   VITE_API_KEY=your_api_key_here
+   VITE_AUTH_DOMAIN=your_project_id.firebaseapp.com
+   VITE_PROJECT_ID=your_project_id
+   VITE_STORAGE_BUCKET=your_project_id.appspot.com
+   VITE_MESSAGING_SENDER_ID=your_messaging_sender_id
+   VITE_APP_ID=your_app_id
+   VITE_MEASUREMENT_ID=your_measurement_id
+   ```
+
+4. **Configure Firebase Authentication:**
+   - In Firebase Console, go to Authentication > Sign-in method
+   - Enable Email/Password authentication
+
+5. **Configure Firestore Database:**
+   - In Firebase Console, go to Firestore Database
+   - Create a database in production mode
+   - Set up security rules as needed
+
+### Running the Application
+
+1. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+2. **Open your browser:**
+   Navigate to the URL shown in your terminal
+
+
+### App Usage
+
+- **Search features:** Try searching for "California magnitude 5+" or "Japan last week"
+- **Map interaction:** Click on earthquake markers for details
+- **Admin features:** Promote users to admin role via the admin panel
+
+---
+
+### Skipping Setup
+
+If you don't want to setup the app on your machine you can just test it in https://earthquake-app-88m.pages.dev/
+
+---
+
+### Project Plan: Earthquake Visualizer
 
 ### **Initial Predictions**
 
